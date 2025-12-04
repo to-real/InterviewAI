@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:docs.deepwisdom.ai)",
+      "Bash(git clone:*)",
+      "Bash(curl:*)",
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(METAGPT_CONFIG=./config2.yaml python:*)",
+      "Bash(pip install:*)",
+      "Bash(npm install)",
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(for:*)",
+      "Bash(do curl -X POST http://localhost:8000/api/interview/answer -H \"Content-Type: application/json\" -d \"{\"\"session_id\"\": \"\"5fdf0052-579d-4afa-8a93-78324a75ea93\"\", \"\"round_number\"\": $i, \"\"answer\"\": \"\"Test answer for round $i\"\"}\")",
+      "Bash(done:*)",
+      "Bash(find:*)",
+      "Bash(pip show:*)",
+      "Bash(findstr:*)",
+      "Bash(netstat:*)",
+      "Bash(npm run dev)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
