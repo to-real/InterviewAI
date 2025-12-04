@@ -55,3 +55,28 @@ real_*.json
 # Temporary files
 *.tmp
 *.temp
+
+# 🚀 排除研究文件和大文件（用于快速部署）
+research/
+metagpt-research/
+*.zip
+*.tar.gz
+*.rar
+
+# 排除不必要的文档和测试
+docs/research/
+backend/tests/
+backend/test_*.py
+backend/debug_*.py
+backend/simple_*.py
+
+# 排除构建产物
+frontend/.next/
+frontend/build/
+frontend/dist/
+
+# 排除缓存
+.cache/
+*.cache
+.npm/
+.yarn/
